@@ -1,0 +1,355 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+    <title>CharityDirect Welcome Email</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            background-color: #f3f4f6;
+            max-height: 100vh;
+            display: flex;
+            flex-direction: column;
+        }
+
+        .email-container {
+            width: 800px;
+            margin: 0 auto;
+            background-color: #ffffff;
+            border-radius: 24px;
+            overflow: hidden;
+            display: flex;
+            flex-direction: column;
+            /* min-height: 100vh;     */
+        }
+
+        .header {
+            padding: 30px;
+            text-align: center;
+        }
+
+        .logo {
+            width: 200px;
+            height: auto;
+            display: block;
+            margin: 0 auto;
+        }
+
+        .main-content {
+            padding: clamp(20px, 14px + 1.875vw, 50px) clamp(15px, -10px + 7.8125vw, 140px);
+            text-align: center;
+            flex: 1;
+        }
+
+        .illustration {
+            width: 160px;
+            height: 160px;
+            margin: 0 auto 30px auto;
+            display: block;
+        }
+
+        .welcome-title {
+            font-size: clamp(20px, 19.2px + 0.25vw, 24px);
+            font-family: 'Montserrat', sans-serif;
+            font-weight: 500;
+            color: #003276;
+            margin-bottom: 20px;
+            line-height: 1;
+
+        }
+
+        .greeting {
+            font-size: 14px;
+            font-family: 'Open Sans', sans-serif;
+            color: #374151;
+            margin-bottom: 10px;
+        }
+
+        .welcome-text {
+            font-size: 16px;
+            font-family: 'Open Sans', sans-serif;
+            color: #262626;
+            line-height: 1.6;
+
+        }
+
+        .cta-button {
+            display: inline-block;
+            font-family: 'Montserrat', sans-serif;
+            background-color: #1e40af;
+            color: #ffffff;
+            padding: 14px 28px;
+            text-decoration: none;
+            border-radius: 28px;
+            font-size: 16px;
+            font-weight: 500;
+            margin: 20px 0;
+        }
+
+        .cta-button:hover {
+            background-color: #1d4ed8;
+        }
+
+        .help-text {
+            font-size: 14px;
+            font-family: 'Open Sans', sans-serif;
+            color: #262626;
+            line-height: 1.5;
+            margin: 10px 0 20px 0;
+        }
+
+        .signature {
+            font-size: 14px;
+            font-family: 'Open Sans', sans-serif;
+            color: #262626;
+            line-height: 1.4;
+        }
+
+        .footer {
+            background-color: #D6E7FF;
+            font-family: 'Open Sans', sans-serif;
+            padding: 25px 40px;
+            text-align: center;
+            margin-top: 25px;
+        }
+
+        .footer-text {
+            font-size: 12px;
+            font-family: 'Open Sans', sans-serif;
+            color: #003276;
+            line-height: 1.4;
+            margin-bottom: 8px;
+            font-weight: 400;
+
+        }
+
+        .copyright {
+            font-size: 12px;
+            font-family: 'Open Sans', sans-serif;
+            color: #003276;
+            font-weight: 600;
+        }
+
+
+        @media screen and (max-width: 1920px) {}
+
+        /* Responsive Design */
+        @media screen and (max-width: 1200px) {
+            .email-container {
+                width: 90%;
+                max-width: 700px;
+            }
+
+        }
+
+        @media screen and (max-width: 768px) {
+            .email-container {
+                width: 90%;
+                max-width: 600px;
+            }
+
+            .header {
+                padding: 30px 20px;
+            }
+
+            .logo {
+                width: 180px;
+            }
+
+            .illustration {
+                width: 140px;
+                height: 140px;
+                margin-bottom: 30px;
+            }
+
+            .welcome-title {
+                /* font-size: 24px; */
+                margin-bottom: 25px;
+            }
+
+            .greeting {
+                font-size: 16px;
+            }
+
+            .welcome-text {
+                font-size: 15px;
+            }
+
+            .cta-button {
+                padding: 12px 28px;
+                font-size: 15px;
+            }
+
+            .footer {
+                padding: 20px 25px;
+            }
+        }
+
+        @media screen and (max-width: 480px) {
+
+            .email-container {
+                width: 90%;
+            }
+
+            .header {
+                padding: 25px 15px;
+            }
+
+            .logo {
+                width: 160px;
+            }
+
+            .illustration {
+                width: 120px;
+                height: 120px;
+                margin-bottom: 25px;
+            }
+
+            .welcome-title {
+                /* font-size: 22px; */
+                margin-bottom: 20px;
+            }
+
+            .greeting {
+                font-size: 15px;
+            }
+
+            .welcome-text {
+                font-size: 14px;
+            }
+
+            .cta-button {
+                padding: 10px 24px;
+                font-size: 14px;
+                width: 100%;
+            }
+
+            .help-text {
+                font-size: 13px;
+            }
+
+            .signature {
+                font-size: 13px;
+            }
+
+            .footer {
+                padding: 15px 20px;
+            }
+        }
+
+        @media screen and (max-width: 320px) {
+            .header {
+                padding: 20px 10px;
+            }
+
+            .logo {
+                width: 140px;
+            }
+
+            .illustration {
+                width: 100px;
+                height: 100px;
+                margin-bottom: 20px;
+            }
+
+            .welcome-title {
+                /* font-size: 20px; */
+                margin-bottom: 15px;
+            }
+
+            .greeting {
+                font-size: 14px;
+            }
+
+            .welcome-text {
+                font-size: 13px;
+            }
+
+            .cta-button {
+                padding: 8px 20px;
+                font-size: 13px;
+            }
+
+            .help-text {
+                font-size: 12px;
+            }
+
+            .signature {
+                font-size: 12px;
+            }
+
+            .footer {
+                padding: 12px 15px;
+            }
+
+            .footer-text {
+                font-size: 11px;
+            }
+
+            .copyright {
+                font-size: 11px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <div class="header">
+            <img src="images/Vector.png" alt="CharityDirect Logo" class="logo">
+        </div>
+    </header>
+    <div class="main-container">
+        <div class="email-container">
+            <div class="main-content">
+                <img src="images/34721052_social_media_70 2.png" alt="Welcome Illustration" class="illustration">
+                <div class>
+                    <h1 class="welcome-title">Welcome to charitydirect</h1>
+
+                    <p class="greeting">Hi <b>[First Name],</b></p>
+
+                    <p class="welcome-text">
+                        Welcome aboard! Your account has been successfully verified.<br>
+                        You can now log in and start exploring your advisor dashboard:
+                    </p>
+
+                    <a href="#" class="cta-button">Go To Dashboard</a>
+
+                    <p class="help-text">
+                        Need help? If you didn't initiate this action or have any questions, you can safely ignore this
+                        email or
+                        [contact our support team].
+                    </p>
+
+                    <div class="signature">
+                        Thank you,<br>
+                        The charitydirect Team<br>
+                        charity-direct.com
+                    </div>
+                </div>
+            </div>
+
+        </div>
+        <div class="footer">
+            <p class="footer-text">
+                This email was sent to [user@email.com]. If you believe this was a mistake, please disregard it.
+            </p>
+            <p class="copyright">
+                © 2025 charitydirect LLC. All rights reserved.
+            </p>
+        </div>
+    </div>
+
+</body>
+
+</html>
